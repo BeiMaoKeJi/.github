@@ -1,0 +1,37 @@
+<div align="center">
+
+<h1>SIS 工作室</h1>
+
+由个人维护的组织仓库，组织项目多为豆包智能体 + DeepSeek 协同完成开发。
+
+[![Repos](https://img.shields.io/badge/Repositories-5-blue.svg?logo=github)](https://github.com/BeiMaoKeJi?tab=repositories)
+[![AI](https://img.shields.io/badge/Built%20with-Doubao%20%2B%20DeepSeek-7B68EE.svg)](https://github.com/BeiMaoKeJi)
+
+</div>
+
+---
+
+## ⭐ 置顶项目
+
+### [Sis-Null](https://github.com/BeiMaoKeJi/Sis-Null)
+
+> 面向空元的底层抽象容器，用于统一管理虚无态资源，实现零开销的空值调度。
+
+一个**没有任何实际意义**的玩梗仓库：把一切资源抽象为 `null`，再以零开销调度 `null`，最终得到 `null`。零开销、无状态、100% 测试覆盖（0 行代码，0 个用例）。
+
+`null` · `zero-overhead` · `meme`
+
+---
+
+## 其他项目
+
+| 项目 | 说明 |
+| --- | --- |
+| [ColorOS DCP演示](https://github.com/BeiMaoKeJi/-ColorOS-DCP) | 基于 Shizuku + 官方 DevicePolicyManager API 的设备托管外观演示 |
+| [NorPatch](https://github.com/BeiMaoKeJi/NorPatch) | 基于 APatch 二次修改的 NP 管理器，三套 UI 布局 |
+| [TCMD-SELinux-Fix](https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix) | 修复 ColorOS 上 tcmd socket 被 SELinux 拒绝的内核模块 |
+| [Nex-OnePlus11-ExploitTool](https://github.com/BeiMaoKeJi/Nex---OnePlus11-ExploitTool) | 一加 11 指定 ColorOS 版本的临时提权研究工具 |
+
+---
+
+<sub>所有项目均为个人学习与研究用途，禁止商业化与倒卖。Powered by Doubao Agent × DeepSeek.</sub>
