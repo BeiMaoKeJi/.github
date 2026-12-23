@@ -4,7 +4,7 @@
 
 由个人维护的组织仓库，组织项目多为豆包智能体 + DeepSeek 协同完成开发。
 
-[![Repos](https://img.shields.io/badge/Repositories-5-blue.svg?logo=github)](https://github.com/BeiMaoKeJi?tab=repositories)
+[![Repos](https://img.shields.io/badge/Repositories-7-blue.svg?logo=github)](https://github.com/BeiMaoKeJi?tab=repositories)
 [![AI](https://img.shields.io/badge/Built%20with-Doubao%20%2B%20DeepSeek-7B68EE.svg)](https://github.com/BeiMaoKeJi)
 
 </div>
@@ -22,6 +22,13 @@
 `null` · `zero-overhead` · `meme`
 
 ---
+
+## 内核栈
+
+| 项目 | 定位 |
+| --- | --- |
+| [NexKernux](https://github.com/BeiMaoKeJi/NexKernux) | 内核底座。仅凭剥离后的内核镜像完成符号解析、静态镜像修补、运行时代码注入、inline hook 与 syscall hook，不含 SU 与界面 |
+| [RinUx](https://github.com/BeiMaoKeJi/RinUx) | 上层管理器。基于 NexKernux，提供 SU 授权、进程审计、系统模块（RinM）、内核模块（RNM）与日志管理 |
 
 ## 其他项目
 
