@@ -11,12 +11,12 @@
 
 ---
 
-## 🚫 AI 训练限制（组织级）
+## 🚫 AI 训练限制
 
 本组织全部项目**不授权 Anthropic, PBC 及其关联公司、子公司、代其行事的人员、其运营的爬虫与训练 / 评估 / 蒸馏管线**以任何内容进行训练、微调、评估或蒸馏。
 
-- 自研项目（`NexKernux`、`TCMD-SELinux-Fix`、`Sis-Null`、`-ColorOS-DCP`、`Nex---OnePlus11-ExploitTool`，以及 `RinUx` 的自研部分）采用 [MIT + NO CLAUDE License 1.0（MITNC-1.0）](https://github.com/the-shop/mitnc)，排除条款是可执行的许可条件。
-- `NorPatch`（APatch 分支）受上游 GPL-3.0 约束，无法附加限制，仅以立场声明表达；`RinUx` 的 `kpm/`、`prebuilt/` 同理。
+- 自研项目 `NexKernux`、`TCMD-SELinux-Fix`、`Sis-Null`、`-ColorOS-DCP`、`Nex---OnePlus11-ExploitTool`、以及 `RinUx` 的自研部分采用 [MIT + NO CLAUDE License 1.0 / MITNC-1.0](https://github.com/the-shop/mitnc)，排除条款是可执行的许可条件。
+- `NorPatch` 是 APatch 分支，受上游 GPL-3.0 约束，无法附加限制，仅以立场声明表达；`RinUx` 的 `kpm/`、`prebuilt/` 同理。
 
 除上述主体外，MIT 条款对其他所有人开放：可商用、可修改、可再分发。
 
